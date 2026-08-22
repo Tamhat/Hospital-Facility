@@ -1,13 +1,9 @@
 package com.hospital.facility.repository;
 
-import java.util.List;
-import java.util.Optional;
+import com.hospital.facility.entity.HospitalNetwork;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
 
-public interface HospitalNetworkRepository {
-    HospitalNetwork save(HospitalNetwork entity);
-    Optional<HospitalNetwork> findById(Long id);
-    List<HospitalNetwork> findAll();
-    void deleteById(Long id);
-    boolean existsById(Long id);
-    long count();
+@Repository
+public interface HospitalNetworkRepository extends JpaRepository<HospitalNetwork, Long> {
 }

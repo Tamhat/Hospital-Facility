@@ -1,13 +1,9 @@
 package com.hospital.facility.repository;
 
-import java.util.List;
-import java.util.Optional;
+import com.hospital.facility.entity.Encounter;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
 
-public interface EncounterRepository {
-    Encounter save(Encounter entity);
-    Optional<Encounter> findById(Long id);
-    List<Encounter> findAll();
-    void deleteById(Long id);
-    boolean existsById(Long id);
-    long count();
+@Repository
+public interface EncounterRepository extends JpaRepository<Encounter, Long> {
 }

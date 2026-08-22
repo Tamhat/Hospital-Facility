@@ -1,13 +1,9 @@
 package com.hospital.facility.repository;
 
-import java.util.List;
-import java.util.Optional;
+import com.hospital.facility.entity.Branch;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
 
-public interface BranchRepository {
-    Branch save(Branch entity);
-    Optional<Branch> findById(Long id);
-    List<Branch> findAll();
-    void deleteById(Long id);
-    boolean existsById(Long id);
-    long count();
+@Repository
+public interface BranchRepository extends JpaRepository<Branch, Long> {
 }

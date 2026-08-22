@@ -1,13 +1,9 @@
 package com.hospital.facility.repository;
 
-import java.util.List;
-import java.util.Optional;
+import com.hospital.facility.entity.Document;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
 
-public interface DocumentRepository {
-    Document save(Document entity);
-    Optional<Document> findById(Long id);
-    List<Document> findAll();
-    void deleteById(Long id);
-    boolean existsById(Long id);
-    long count();
+@Repository
+public interface DocumentRepository extends JpaRepository<Document, Long> {
 }

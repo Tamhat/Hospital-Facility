@@ -1,13 +1,9 @@
 package com.hospital.facility.repository;
 
-import java.util.List;
-import java.util.Optional;
+import com.hospital.facility.entity.Ward;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
 
-public interface WardRepository {
-    Ward save(Ward entity);
-    Optional<Ward> findById(Long id);
-    List<Ward> findAll();
-    void deleteById(Long id);
-    boolean existsById(Long id);
-    long count();
+@Repository
+public interface WardRepository extends JpaRepository<Ward, Long> {
 }

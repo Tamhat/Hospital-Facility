@@ -1,13 +1,9 @@
 package com.hospital.facility.repository;
 
-import java.util.List;
-import java.util.Optional;
+import com.hospital.facility.entity.Prescription;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
 
-public interface PrescriptionRepository {
-    Prescription save(Prescription entity);
-    Optional<Prescription> findById(Long id);
-    List<Prescription> findAll();
-    void deleteById(Long id);
-    boolean existsById(Long id);
-    long count();
+@Repository
+public interface PrescriptionRepository extends JpaRepository<Prescription, Long> {
 }

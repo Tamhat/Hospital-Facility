@@ -1,13 +1,9 @@
 package com.hospital.facility.repository;
 
-import java.util.List;
-import java.util.Optional;
+import com.hospital.facility.entity.DischargeSummary;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
 
-public interface DischargeSummaryRepository {
-    DischargeSummary save(DischargeSummary entity);
-    Optional<DischargeSummary> findById(Long id);
-    List<DischargeSummary> findAll();
-    void deleteById(Long id);
-    boolean existsById(Long id);
-    long count();
+@Repository
+public interface DischargeSummaryRepository extends JpaRepository<DischargeSummary, Long> {
 }

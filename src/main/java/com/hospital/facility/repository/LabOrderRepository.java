@@ -1,13 +1,9 @@
 package com.hospital.facility.repository;
 
-import java.util.List;
-import java.util.Optional;
+import com.hospital.facility.entity.LabOrder;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
 
-public interface LabOrderRepository {
-    LabOrder save(LabOrder entity);
-    Optional<LabOrder> findById(Long id);
-    List<LabOrder> findAll();
-    void deleteById(Long id);
-    boolean existsById(Long id);
-    long count();
+@Repository
+public interface LabOrderRepository extends JpaRepository<LabOrder, Long> {
 }

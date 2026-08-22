@@ -1,13 +1,9 @@
 package com.hospital.facility.repository;
 
-import java.util.List;
-import java.util.Optional;
+import com.hospital.facility.entity.InsurancePolicy;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
 
-public interface InsurancePolicyRepository {
-    InsurancePolicy save(InsurancePolicy entity);
-    Optional<InsurancePolicy> findById(String id);
-    List<InsurancePolicy> findAll();
-    void deleteById(String id);
-    boolean existsById(String id);
-    long count();
+@Repository
+public interface InsurancePolicyRepository extends JpaRepository<InsurancePolicy, String> {
 }
