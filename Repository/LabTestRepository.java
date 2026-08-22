@@ -1,0 +1,11 @@
+import java.util.List;
+import java.util.Optional;
+
+public interface LabTestRepository {
+    LabTest save(LabTest entity);
+    Optional<LabTest> findById(Long id);
+    List<LabTest> findAll();
+    void deleteById(Long id);
+    boolean existsById(Long id);
+    long count();
+}
